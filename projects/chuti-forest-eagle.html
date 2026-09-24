@@ -1,0 +1,277 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Chuti Forest Eagle Resort — Website</title>
+  <meta content="Luxury resort marketing website for Chuti Forest Eagle Resort — Next.js 16, React 19, TypeScript, and Tailwind CSS 4" name="description">
+  <meta content="Chuti Forest Eagle Resort, Next.js, React, TypeScript, Tailwind CSS, Resort Website, Shamshernagar" name="keywords">
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Critical Inline Styles for Instant Visibility -->
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #16213e 100%);
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      font-family: "Open Sans", sans-serif;
+      color: #e0e0e0;
+    }
+    .portfolio-details {
+      padding: 40px 0;
+      background: transparent;
+    }
+    .portfolio-details .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    .portfolio-details .portfolio-info {
+      background: rgba(26, 26, 46, 0.8);
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .portfolio-details .portfolio-info h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #12d640;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    .portfolio-details .portfolio-info h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #12d640;
+      margin-top: 25px;
+      margin-bottom: 15px;
+    }
+    .portfolio-details .portfolio-info h5 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .portfolio-details .portfolio-info p {
+      color: #e0e0e0;
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+    .portfolio-details .portfolio-info ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 20px;
+    }
+    .portfolio-details .portfolio-info ul li {
+      color: #d0d0d0;
+      padding: 8px 0;
+      padding-left: 25px;
+      position: relative;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .portfolio-details .portfolio-info ul li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #12d640;
+      font-size: 1.1rem;
+    }
+    .portfolio-details .portfolio-info ul li strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .portfolio-details .portfolio-info a {
+      color: #12d640;
+      text-decoration: none;
+    }
+    .portfolio-details .portfolio-info a:hover {
+      color: #0fb835;
+      text-decoration: underline;
+    }
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 24px;
+    }
+    .tech-tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(18, 214, 64, 0.12);
+      border: 1px solid rgba(18, 214, 64, 0.35);
+      color: #12d640;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 0.9rem;
+    }
+    .stack-table th,
+    .stack-table td {
+      padding: 8px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-align: left;
+      vertical-align: top;
+    }
+    .stack-table th {
+      background: rgba(18, 214, 64, 0.12);
+      color: #12d640;
+      font-weight: 600;
+      width: 30%;
+    }
+    .stack-table td {
+      color: #d0d0d0;
+    }
+    .visit-btn {
+      display: inline-block;
+      padding: 14px 35px;
+      background: linear-gradient(135deg, #1e3a5f 0%, #0d7377 50%, #14a085 100%);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      margin: 8px;
+      box-shadow: 0 4px 20px rgba(13, 115, 119, 0.4);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border: none;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    }
+    .visit-btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 8px 30px rgba(13, 115, 119, 0.6);
+      background: linear-gradient(135deg, #14a085 0%, #0d7377 50%, #1e3a5f 100%);
+      color: #ffffff;
+      text-decoration: none;
+    }
+  </style>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ======= Portfolio Details ======= -->
+  <main id="main">
+    <div id="portfolio-details" class="portfolio-details">
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-12 portfolio-info">
+            <br>
+            <h2 style="color:#12d640">🌲 Chuti Forest Eagle Resort — Website</h2>
+
+            <p style="font-size: 1.1em; color: #ccc; margin-bottom: 25px;">
+              Luxury resort marketing website for Chuti Forest Eagle Resort — built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4. Features a responsive multi-page experience with room listings, gallery mosaic, and WhatsApp-based contact enquiry.
+            </p>
+
+            <div class="tech-tags">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind CSS</span>
+            </div>
+
+            <ul style="margin-bottom: 30px;">
+              <li><strong style="color:#fff">🌍 Live Website</strong>: <a href="https://chutiforesteagle.com/" target="_blank" rel="noopener noreferrer" style="color:#12d640">chutiforesteagle.com</a></li>
+              <li><strong style="color:#fff">📋 Type</strong>: Frontend-only luxury resort marketing site (no backend / DB / CMS)</li>
+              <li><strong style="color:#fff">📍 Location</strong>: BAF Base Shamshernagar, Moulvibazar, Sylhet — a Chuti group property</li>
+              <li><strong style="color:#fff">🏢 Parent Company</strong>: Chuti Group</li>
+            </ul>
+
+            <h4 style="color:#12d640; margin-top: 30px;">📋 Project Overview</h4>
+            <p>
+              Chuti Forest Eagle Resort is Chuti group's flagship leisure destination within Bangladesh Air Force Base Shamshernagar. This website presents the resort's premium rooms, amenities, gallery, and booking enquiry flow — combining military-grade security positioning with signature hospitality branding.
+            </p>
+            <p>
+              The site is a frontend-only Next.js application: static content, local images, and a WhatsApp deep-link enquiry form — no server-side database or CMS required.
+            </p>
+
+            <h4 style="color:#12d640; margin-top: 30px;">✨ Key Features</h4>
+            <ul>
+              <li><strong style="color:#fff">Multi-page resort experience</strong> — Home, rooms &amp; suites, restaurant, events, about, and contact pages.</li>
+              <li><strong style="color:#fff">Room listings</strong> — Executive King Room and Premium Suite with pricing, amenities, and booking CTAs.</li>
+              <li><strong style="color:#fff">Gallery mosaic</strong> — Visual showcase of forest views, pool, and resort grounds.</li>
+              <li><strong style="color:#fff">WhatsApp enquiry</strong> — Contact flow via WhatsApp deep-link for reservations and inquiries.</li>
+              <li><strong style="color:#fff">Custom design system</strong> — Forest / gold / cream CSS variables with Cormorant Garamond &amp; DM Sans typography.</li>
+              <li><strong style="color:#fff">SEO metadata</strong> — Optimized page titles and descriptions via Next.js metadata API.</li>
+              <li><strong style="color:#fff">Responsive layout</strong> — Mobile-first design across all breakpoints.</li>
+            </ul>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🛠️ Full Tech Stack</h4>
+            <table class="stack-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Technology</th>
+                  <th>Version</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Framework</td><td>Next.js (App Router)</td><td>16.2.9</td></tr>
+                <tr><td>UI Library</td><td>React</td><td>19.2.4</td></tr>
+                <tr><td>Language</td><td>TypeScript</td><td>5.x</td></tr>
+                <tr><td>Styling</td><td>Tailwind CSS</td><td>4.x</td></tr>
+                <tr><td>CSS tooling</td><td>PostCSS (@tailwindcss/postcss)</td><td>—</td></tr>
+                <tr><td>Fonts</td><td>Google Fonts via next/font (Cormorant Garamond, DM Sans)</td><td>—</td></tr>
+                <tr><td>Images</td><td>next/image</td><td>—</td></tr>
+                <tr><td>Linting</td><td>ESLint + eslint-config-next</td><td>9 / 16.2.9</td></tr>
+              </tbody>
+            </table>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🏗️ Architecture &amp; Practices</h4>
+            <ul>
+              <li><strong style="color:#fff">Routing</strong> — Next.js App Router (<code style="color:#ccc">app/</code> directory).</li>
+              <li><strong style="color:#fff">Components</strong> — Modular React components: Header, Footer, Hero, Gallery, Contact, and more.</li>
+              <li><strong style="color:#fff">Design system</strong> — Custom CSS variables for forest, gold, and cream brand palette.</li>
+              <li><strong style="color:#fff">Assets</strong> — Local static images served from <code style="color:#ccc">public/</code>.</li>
+              <li><strong style="color:#fff">Image optimization</strong> — next/image for responsive, optimized loading.</li>
+            </ul>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🔗 Part of Chuti Group Ecosystem</h4>
+            <p>
+              This project joins the Chuti Group portfolio alongside Chuti Group corporate site, Chuti Beach Resort, Chuti Resort Gazipur, and inventory management — each tailored to its hospitality segment while maintaining consistent brand quality.
+            </p>
+
+            <div style="margin-top: 40px; padding: 20px; background: rgba(18, 214, 64, 0.1); border-left: 4px solid #12d640; border-radius: 4px;">
+              <p style="margin: 0; font-style: italic; color: #ccc;">
+                A modern frontend-only resort website demonstrating Next.js App Router, React 19 component architecture, Tailwind CSS 4 design systems, and production-ready SEO — built for a premium forest retreat at BAF Base Shamshernagar.
+              </p>
+            </div>
+
+            <div style="margin-top: 30px; text-align: center;">
+              <a href="https://chutiforesteagle.com/" target="_blank" rel="noopener noreferrer" class="visit-btn">🌐 Visit Website</a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div><!-- End Portfolio Details -->
+  </main><!-- End #main -->
+
+</body>
+</html>

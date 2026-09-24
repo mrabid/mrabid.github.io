@@ -1,0 +1,291 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>PRB Post — AI-Powered Modern News &amp; Media Platform</title>
+  <meta content="Full-stack Bengali news portal built with Django 6, DRF, PostgreSQL, and Next.js 16. Deployed on Railway with custom domain prbpost.com." name="description">
+  <meta content="PRB Post, News Portal, Django, Next.js, JWT, Bengali News, Railway, PostgreSQL, Cloudflare R2" name="keywords">
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Critical Inline Styles for Instant Visibility -->
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #16213e 100%);
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      font-family: "Open Sans", sans-serif;
+      color: #e0e0e0;
+    }
+    .portfolio-details {
+      padding: 40px 0;
+      background: transparent;
+    }
+    .portfolio-details .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    .portfolio-details .portfolio-info {
+      background: rgba(26, 26, 46, 0.8);
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .portfolio-details .portfolio-info h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #12d640;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    .portfolio-details .portfolio-info h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #12d640;
+      margin-top: 25px;
+      margin-bottom: 15px;
+    }
+    .portfolio-details .portfolio-info h5 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .portfolio-details .portfolio-info p {
+      color: #e0e0e0;
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+    .portfolio-details .portfolio-info ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 20px;
+    }
+    .portfolio-details .portfolio-info ul li {
+      color: #d0d0d0;
+      padding: 8px 0;
+      padding-left: 25px;
+      position: relative;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .portfolio-details .portfolio-info ul li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #12d640;
+      font-size: 1.1rem;
+    }
+    .portfolio-details .portfolio-info ul li strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .portfolio-details .portfolio-info a {
+      color: #12d640;
+      text-decoration: none;
+    }
+    .portfolio-details .portfolio-info a:hover {
+      color: #0fb835;
+      text-decoration: underline;
+    }
+    .stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 0.9rem;
+    }
+    .stack-table th,
+    .stack-table td {
+      padding: 8px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-align: left;
+      vertical-align: top;
+    }
+    .stack-table th {
+      background: rgba(18, 214, 64, 0.12);
+      color: #12d640;
+      font-weight: 600;
+      width: 35%;
+    }
+    .stack-table td {
+      color: #d0d0d0;
+    }
+    .action-btn {
+      display: inline-block;
+      padding: 14px 35px;
+      background: linear-gradient(135deg, #1e3a5f 0%, #0d7377 50%, #14a085 100%);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      margin: 8px;
+      box-shadow: 0 4px 20px rgba(13, 115, 119, 0.4);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border: none;
+      position: relative;
+      overflow: hidden;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    }
+    .action-btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 8px 30px rgba(13, 115, 119, 0.6);
+      background: linear-gradient(135deg, #14a085 0%, #0d7377 50%, #1e3a5f 100%);
+      color: #ffffff;
+      text-decoration: none;
+    }
+  </style>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ======= Portfolio Details ======= -->
+  <main id="main">
+    <div id="portfolio-details" class="portfolio-details">
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-12 portfolio-info">
+            <br>
+            <h2 style="color:#12d640">📰 PRB Post — AI-Powered Modern News &amp; Media Platform</h2>
+
+            <p style="font-size: 1.1em; color: #ccc; margin-bottom: 25px;">
+              Developed a production-grade Bengali news and media platform using a monorepo architecture (Django 6 REST API + Next.js 16 frontend). Implemented JWT authentication, role-based CMS permissions, versioned REST APIs with OpenAPI documentation, and a reverse-proxy admin panel served from a single custom domain. Deployed backend, frontend, and PostgreSQL on Railway with Docker; media assets stored on Cloudflare R2/S3 via django-storages. Set up GitHub Actions for automated linting, testing, and build verification.
+            </p>
+
+            <ul style="margin-bottom: 30px;">
+              <li><strong>📋 Type</strong>: Full-stack Bengali news portal + CMS</li>
+              <li><strong>🌍 Live URL</strong>: <a href="https://prbpost.com/" target="_blank" rel="noopener noreferrer" style="color:#12d640">prbpost.com</a></li>
+              <li><strong>📁 Structure</strong>: Monorepo — <code style="color:#ccc">backend/</code> (Django API) + <code style="color:#ccc">frontend/</code> (Next.js)</li>
+              <li><strong>🚀 Deployment</strong>: Railway (backend, frontend, PostgreSQL) + custom domain + Cloudflare R2 media</li>
+            </ul>
+
+            <h4 style="color:#12d640; margin-top: 30px;">✨ Key Features</h4>
+            <ul>
+              <li><strong style="color:#fff">Bengali news portal</strong> — Homepage, categories, tags, search, video, and author pages.</li>
+              <li><strong style="color:#fff">Custom CMS</strong> — Article/video publishing, SEO tags, featured and breaking news.</li>
+              <li><strong style="color:#fff">Role-based access</strong> — Admin, Editor, Reporter, Member, and Reader roles.</li>
+              <li><strong style="color:#fff">JWT authentication</strong> — Register, login, profile API with access + refresh tokens and blacklist.</li>
+              <li><strong style="color:#fff">Admin proxy architecture</strong> — Single-domain CMS via Next.js reverse proxy (<code style="color:#ccc">/admin/*</code>, <code style="color:#ccc">/static/*</code>, <code style="color:#ccc">/media/*</code>).</li>
+              <li><strong style="color:#fff">API versioning</strong> — <code style="color:#ccc">/api/v1/</code> with Swagger / OpenAPI docs.</li>
+              <li><strong style="color:#fff">Cloud media storage</strong> — Thumbnails and videos on S3 / Cloudflare R2.</li>
+              <li><strong style="color:#fff">Performance optimization</strong> — Server-side paginated tag picker for large tag lists; S3 timeout tuning.</li>
+            </ul>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🏗️ Architecture</h4>
+            <p>
+              <strong style="color:#fff">Request flow</strong> — Browser → <code style="color:#ccc">prbpost.com</code> (Next.js on Railway) → public pages fetch REST API (<code style="color:#ccc">/api/v1/</code>); admin and media routes proxied to Django backend → Gunicorn → PostgreSQL + S3/R2 + Redis/Celery (background jobs).
+            </p>
+            <p>
+              <strong style="color:#fff">Backend pattern</strong> — views → services (write) / selectors (read) → PostgreSQL across 18 domain modules: accounts, content, articles, categories, tags, comments, videos, advertisements, sync, media, subscriptions, search, notifications, analytics, ai, live, podcasts, and recommendations.
+            </p>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🛠️ Backend Stack</h4>
+            <table class="stack-table">
+              <tbody>
+                <tr><th>Language</th><td>Python 3.13</td></tr>
+                <tr><th>Framework</th><td>Django 6</td></tr>
+                <tr><th>API</th><td>Django REST Framework 3.17</td></tr>
+                <tr><th>Auth</th><td>JWT (djangorestframework-simplejwt) — access + refresh, token blacklist</td></tr>
+                <tr><th>API docs</th><td>drf-spectacular (Swagger / OpenAPI)</td></tr>
+                <tr><th>Database</th><td>PostgreSQL (psycopg 3)</td></tr>
+                <tr><th>Task queue</th><td>Celery 5 + Redis</td></tr>
+                <tr><th>WSGI</th><td>Gunicorn</td></tr>
+                <tr><th>Static files</th><td>WhiteNoise (compressed manifest)</td></tr>
+                <tr><th>Media storage</th><td>django-storages + boto3 (S3 / Cloudflare R2)</td></tr>
+                <tr><th>Rich text</th><td>django-ckeditor-5 + Bleach sanitization</td></tr>
+                <tr><th>Other</th><td>Pillow, python-decouple, django-cors-headers, django-filter</td></tr>
+              </tbody>
+            </table>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🎨 Frontend Stack</h4>
+            <table class="stack-table">
+              <tbody>
+                <tr><th>Framework</th><td>Next.js 16 (App Router, Turbopack)</td></tr>
+                <tr><th>UI</th><td>React 19 + TypeScript 5</td></tr>
+                <tr><th>Styling</th><td>Tailwind CSS 4</td></tr>
+                <tr><th>Animation</th><td>Framer Motion</td></tr>
+                <tr><th>Icons</th><td>Lucide React</td></tr>
+                <tr><th>Date (Bengali)</th><td>date-bengali-revised</td></tr>
+                <tr><th>Lint</th><td>ESLint 9</td></tr>
+              </tbody>
+            </table>
+
+            <h4 style="color:#12d640; margin-top: 30px;">☁️ Deployment &amp; Infrastructure</h4>
+            <table class="stack-table">
+              <tbody>
+                <tr><th>Hosting</th><td>Railway — newsBackend (<code style="color:#ccc">backend/</code>), newsFrontend (<code style="color:#ccc">frontend/</code>), news_db (PostgreSQL)</td></tr>
+                <tr><th>Custom domain</th><td>prbpost.com → frontend service</td></tr>
+                <tr><th>Containers</th><td>Docker — <code style="color:#ccc">backend/Dockerfile</code>, <code style="color:#ccc">frontend/Dockerfile</code>, <code style="color:#ccc">docker-compose.yml</code></td></tr>
+                <tr><th>CI/CD</th><td>GitHub Actions — Black, isort, Flake8, pytest (backend); ESLint, Next.js build (frontend)</td></tr>
+                <tr><th>Database</th><td>PostgreSQL 18 (production on Railway; SQLite fallback for local dev)</td></tr>
+                <tr><th>Media CDN</th><td>Cloudflare R2 / S3 via django-storages</td></tr>
+              </tbody>
+            </table>
+
+            <h4 style="color:#12d640; margin-top: 30px;">🔧 Dev Tools</h4>
+            <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
+              <div style="flex: 1; min-width: 200px;">
+                <h5 style="color:#fff;">Version Control</h5>
+                <ul>
+                  <li>Git, GitHub</li>
+                </ul>
+              </div>
+              <div style="flex: 1; min-width: 200px;">
+                <h5 style="color:#fff;">Quality</h5>
+                <ul>
+                  <li>Black, isort, Flake8</li>
+                  <li>pytest, pre-commit</li>
+                  <li>ESLint 9</li>
+                </ul>
+              </div>
+              <div style="flex: 1; min-width: 200px;">
+                <h5 style="color:#fff;">Local Dev</h5>
+                <ul>
+                  <li>Docker Compose</li>
+                  <li>Python venv, npm</li>
+                  <li>Swagger UI (/api/docs/)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="margin-top: 40px; padding: 20px; background: rgba(18, 214, 64, 0.1); border-left: 4px solid #12d640; border-radius: 4px;">
+              <p style="margin: 0; font-style: italic; color: #ccc;">
+                PRB Post — Full-stack Bengali news platform built with Django 6, DRF, PostgreSQL, and Next.js 16. Deployed on Railway with custom domain prbpost.com. Features JWT auth, role-based CMS, REST API (<code style="color:#12d640">/api/v1/</code>), admin proxy architecture, S3/R2 media storage, and GitHub Actions CI. Monorepo with Docker support.
+              </p>
+            </div>
+
+            <div style="margin-top: 30px; text-align: center;">
+              <a href="https://prbpost.com/" target="_blank" rel="noopener noreferrer" class="action-btn">🌐 Visit PRB Post</a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div><!-- End Portfolio Details -->
+  </main><!-- End #main -->
+
+</body>
+</html>
